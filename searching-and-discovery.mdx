@@ -1,0 +1,109 @@
+---
+title: Searching and Discovering Designs
+description: Master advanced search techniques and discovery methods to efficiently find relevant design references tailored to your needs.
+---
+
+## Overview
+
+Nicelydone offers powerful search tools to navigate its library of over `178,400` screens and `7,900` user flows from top SaaS applications. You can quickly locate design inspiration by combining keywords, filters, and app-specific refinements. This guide covers essential techniques to streamline your discovery process and uncover tailored references that accelerate your design work.
+
+<Callout kind="tip">
+  Start with broad keywords like "dashboard" or "login form", then refine using filters for precise results.
+</Callout>
+
+## Using Keywords and Advanced Filters
+
+Begin your search on the Nicelydone homepage by entering descriptive keywords in the search bar. Combine them with advanced filters to narrow results.
+
+<Steps>
+  <Step title="Enter Keywords" icon="search">
+    Type terms like "pricing table" or "user profile settings". Nicelydone uses semantic search to match related designs.
+  </Step>
+  <Step title="Apply Filters" icon="filter">
+    Select categories such as component type (`<button>`, modal), color scheme, or layout (`grid`, `sidebar`).
+  </Step>
+  <Step title="Sort Results" icon="list">
+    Choose sorting by popularity, recency, or relevance to prioritize top matches.
+  </Step>
+</Steps>
+
+<CodeGroup tabs="Basic,Advanced">
+  ```text
+  dashboard analytics
+  ```
+  ```text
+  dashboard analytics filter:chart color:orange >50 likes
+  ```
+</CodeGroup>
+
+## Refining Searches by SaaS App Types
+
+Target designs from specific SaaS categories to find contextually relevant examples. Nicelydone categorizes apps by industry and function.
+
+<Columns cols={3}>
+  <Card title="Productivity" icon="calendar" href="#">
+    Apps like Notion and Todoist. Ideal for task management UIs.
+  </Card>
+  <Card title="CRM" icon="users" href="#">
+    Examples from Salesforce and HubSpot. Focus on customer pipelines.
+  </Card>
+  <Card title="E-commerce" icon="shopping-cart" href="#">
+    Shopify and Stripe designs. Perfect for checkout flows.
+  </Card>
+</Columns>
+
+Use the app filter dropdown to select categories, then combine with keywords for hyper-targeted results.
+
+## Viewing Detailed Screen Annotations
+
+Each screen includes layered annotations highlighting key design decisions, responsive behavior, and interaction states.
+
+<Tabs>
+  <Tab title="Desktop View" icon="monitor">
+    Examine full-width layouts with hover states and tooltips.
+    
+    <Image
+      src="https://images.unsplash.com/photo-1461749280684-dccba630e2f6?w=800"
+      alt="Desktop dashboard screen with annotations"
+      width="800"
+      height="500"
+    />
+  </Tab>
+  <Tab title="Mobile View" icon="phone">
+    Review stacked layouts and touch-friendly elements.
+    
+    <Image
+      src="https://images.unsplash.com/photo-1611593731755-f2db80370664?w=400"
+      alt="Mobile settings screen annotations"
+      width="400"
+      height="800"
+    />
+  </Tab>
+</Tabs>
+
+## Analyzing User Flows for UX Insights
+
+User flows map complete journeys across multiple screens, revealing navigation patterns and conversion funnels.
+
+<Expandable title="How to Explore Flows" default-open="true">
+  Click any screen's "View Flow" button to see connected steps. Analyze transitions for onboarding, checkout, or settings changes.
+</Expandable>
+
+```mermaid
+sequenceDiagram
+    participant U as User
+    participant S as Screen 1: Dashboard
+    participant F as Screen 2: Form
+    participant C as Screen 3: Confirmation
+    
+    U->>S: Login & View Dashboard
+    S->>F: Click "New Project"
+    F->>C: Submit Form
+    C->>U: Success Message
+```
+
+<Callout kind="info">
+  Save flows to your library for quick reference during sprints. Export as PDF for team reviews.
+</Callout>
+
+These techniques ensure you discover high-quality, relevant designs efficiently, saving hours in your workflow. Experiment with combinations to build a personalized inspiration collection.
